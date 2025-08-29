@@ -1,0 +1,26 @@
+[
+  {
+    "nama": "Bakso Biasa",
+    "harga": 15000,
+    "image": "bakso_biasa.jpg",
+    "deskripsi": "Bakso daging sapi pilihan dengan kuah kaldu"
+  },
+  {
+    "nama": "Bakso Urat",
+    "harga": 20000,
+    "image": "bakso_urat.jpg",
+    "deskripsi": "Bakso dengan tambahan urat sapi yang kenyal"
+  },
+  {
+    "nama": "Bakso Telur",
+    "harga": 18000,
+    "image": "bakso_telur.jpg",
+    "deskripsi": "Bakso dengan isi telur puyuh special"
+  },
+  {
+    "nama": "Mie Ayam",
+    "harga": 12000,
+    "image": "mie_ayam.jpg",
+    "deskripsi": "Mie ayam dengan topping ayam cincang"
+  }
+]

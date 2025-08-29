@@ -1,0 +1,11 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "nama": "Bakso Biasa",
+      "harga": 15000,
+      "image": "bakso_biasa.jpg",
+      "kategori": "Makanan"
+    }
+  ]
+}
